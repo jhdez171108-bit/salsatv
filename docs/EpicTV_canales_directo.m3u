@@ -1,0 +1,451 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="pere-atb" tvg-logo="https://playlatam.site/logos/canales/atb_color.png?v=26" tvg-chno="1" group-title="Bolivia",ATB · Bolivia
+https://playlatam.site/perelman/atb?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="62d035a624ce" tvg-logo="https://playlatam.site/logos/canales/azteca_7_color.png?v=26" tvg-chno="2" group-title="México",Azteca 7 · México
+https://playlatam.site/perelman/azteca7?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-azteca" tvg-logo="https://playlatam.site/logos/canales/azteca_uno_color.png?v=26" tvg-chno="3" group-title="México",Azteca Uno · México
+https://playlatam.site/perelman/azteca?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="1f237bad03d1" tvg-logo="https://playlatam.site/logos/canales/bein_sports_xtra_espanol_color.png?v=26" tvg-chno="4" group-title="Usa",BeIN Sports Xtra Español · USA
+https://playlatam.site/perelman/beinxtra?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-bicolorplus" tvg-logo="https://playlatam.site/logos/canales/Bicolor_plus_color.png?v=26" tvg-chno="5" group-title="Perú",Bicolor+ · Perú
+https://playlatam.site/perelman/bicolorplus?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-bicolorpremium" tvg-logo="https://playlatam.site/logos/canales/Bicolor_plus_premium_color.png?v=26" tvg-chno="6" group-title="Perú",Bicolor+ Premium · Perú
+https://playlatam.site/perelman/bicolorpremium?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-bicolorpremium2" tvg-logo="https://playlatam.site/logos/canales/Bicolor_plus_premium_2_color.png?v=26" tvg-chno="7" group-title="Perú",Bicolor+ Premium 2 · Perú
+https://playlatam.site/perelman/bicolorpremium2?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-boliviatv" tvg-logo="https://playlatam.site/logos/canales/bolivia_tv_color.png?v=26" tvg-chno="8" group-title="Bolivia",Bolivia TV
+https://playlatam.site/perelman/boliviatv?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-bolivision" tvg-logo="https://playlatam.site/logos/canales/bolivision_color.png?v=26" tvg-chno="9" group-title="Bolivia",Bolivisión · Bolivia
+https://playlatam.site/perelman/bolivision?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-cuatro" tvg-logo="https://playlatam.site/logos/canales/cuatro_color.png?v=26" tvg-chno="10" group-title="España",Cuatro · España
+https://playlatam.site/perelman/cuatro?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="e9d438432821" tvg-logo="https://playlatam.site/logos/canales/DAZN_1_color.png?v=26" tvg-chno="11" group-title="España",DAZN 1 · España
+https://playlatam.site/perelman/dazn1?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="dl-446" tvg-logo="https://playlatam.site/logos/canales/DAZN_2_color.png?v=26" tvg-chno="12" group-title="España",DAZN 2 · España
+https://playlatam.site/perelman/dazn2?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="dl-537" tvg-logo="https://playlatam.site/logos/canales/DAZN_F1_color.png?v=26" tvg-chno="13" group-title="España",DAZN F1 · España
+https://playlatam.site/perelman/daznf1?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="dl-538" tvg-logo="https://playlatam.site/logos/canales/DAZN_LALIGA_color.png?v=26" tvg-chno="14" group-title="España",DAZN LaLiga · España
+https://playlatam.site/perelman/daznlaliga?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="fijo_deportes_tvc" tvg-logo="https://playlatam.site/logos/canales/deportes_tvc_color.png?v=26" tvg-chno="15" group-title="Honduras",Deportes TVC · Honduras
+https://playlatam.site/perelman/dtvcplus?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="9e7fcc8d9c02" tvg-logo="https://playlatam.site/logos/canales/dsports_color.png?v=26" tvg-chno="16" group-title="Latinoamerica",DSports
+https://playlatam.site/perelman/dsportsperu?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="aa15dad8d5ce" tvg-logo="https://playlatam.site/logos/canales/dsports_plus_color.png?v=26" tvg-chno="17" group-title="Latinoamerica",DSports+
+https://playlatam.site/perelman/dsportsplus?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="5a3d537b38cd" tvg-logo="https://playlatam.site/logos/canales/dsports_2_color.png?v=26" tvg-chno="18" group-title="Latinoamerica",DSports 2
+https://playlatam.site/perelman/dsports2?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-entelgol" tvg-logo="https://playlatam.site/logos/canales/entel_gol_color.png?v=26" tvg-chno="19" group-title="Bolivia",Entel Gol · Bolivia
+https://playlatam.site/perelman/entelgol?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-entelgolplus" tvg-logo="https://playlatam.site/logos/canales/entel_gol_plus_color_liviano.png?v=26" tvg-chno="20" group-title="Bolivia",Entel Gol Plus · Bolivia
+https://playlatam.site/perelman/entelgolplus?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="808e6d9de67e" tvg-logo="https://playlatam.site/logos/canales/ESPN_color.png?v=26" tvg-chno="21" group-title="Latinoamerica",ESPN · Latinoamérica
+https://playlatam.site/perelman/espn?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="15847152aa07" tvg-logo="https://playlatam.site/logos/canales/ESPN_2_color.png?v=26" tvg-chno="22" group-title="Latinoamerica",ESPN 2 · Latinoamérica
+https://playlatam.site/perelman/espn2?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="034947eca702" tvg-logo="https://playlatam.site/logos/canales/ESPN_3_color.png?v=26" tvg-chno="23" group-title="Latinoamerica",ESPN 3 · Latinoamérica
+https://playlatam.site/perelman/espn3?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="6f43b06a96fb" tvg-logo="https://playlatam.site/logos/canales/ESPN_4_color.png?v=26" tvg-chno="24" group-title="Latinoamerica",ESPN 4 · Latinoamérica
+https://playlatam.site/perelman/espn4?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="e00a22b17eee" tvg-logo="https://playlatam.site/logos/canales/ESPN_5_color.png?v=26" tvg-chno="25" group-title="Latinoamerica",ESPN 5 · Latinoamérica
+https://playlatam.site/perelman/espn5?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="f057222d4f8e" tvg-logo="https://playlatam.site/logos/canales/ESPN_6_color.png?v=26" tvg-chno="26" group-title="Latinoamerica",ESPN 6 · Latinoamérica
+https://playlatam.site/perelman/espn6?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="caef396f1ca3" tvg-logo="https://playlatam.site/logos/canales/ESPN_7_color.png?v=26" tvg-chno="27" group-title="Latinoamerica",ESPN 7 · Latinoamérica
+https://playlatam.site/perelman/espn7?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="td-17" tvg-logo="https://playlatam.site/logos/canales/fox_color.png?v=26" tvg-chno="28" group-title="México",FOX One · México
+https://playlatam.site/perelman/fox?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-futbolcanal" tvg-logo="https://playlatam.site/logos/canales/futbol_canal_color.png?v=26" tvg-chno="29" group-title="Bolivia",Fútbol Canal · Bolivia
+https://playlatam.site/perelman/futbolcanal?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-l1max" tvg-logo="https://playlatam.site/logos/canales/L1_max_color.png?v=26" tvg-chno="30" group-title="Perú",L1MAX · Perú
+https://playlatam.site/perelman/l1max?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-l1" tvg-logo="https://playlatam.site/logos/canales/l1_color.png?v=26" tvg-chno="31" group-title="Perú",L1 · Perú
+https://playlatam.site/perelman/l1?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="deporagenda-la1ess" tvg-logo="https://playlatam.site/logos/canales/la_1_espana_color.png?v=26" tvg-chno="32" group-title="España",La 1 · España
+https://playlatam.site/perelman/la1?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-lasexta" tvg-logo="https://playlatam.site/logos/canales/lasexta_color.png?v=26" tvg-chno="33" group-title="España",laSexta · España
+https://playlatam.site/perelman/lasexta?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-nba01" tvg-logo="" tvg-chno="34" group-title="Exclusivos",NBA League Pass · NBA · Golden State Warriors–Denver Nuggets
+https://playlatam.site/perelman/nba01?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-reduno" tvg-logo="https://playlatam.site/logos/canales/red_uno_color_liviano.png?v=26" tvg-chno="35" group-title="Bolivia",Red Uno · Bolivia
+https://playlatam.site/perelman/reduno?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="fijo_teleamazonas_cab_6" tvg-logo="https://playlatam.site/logos/canales/teleamazonas_color.png?v=26" tvg-chno="36" group-title="Ecuador",Teleamazonas · Ecuador
+https://playlatam.site/perelman/teleamazonas?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-telecinco" tvg-logo="https://playlatam.site/logos/canales/telecinco_color.png?v=26" tvg-chno="37" group-title="España",Telecinco · España
+https://playlatam.site/perelman/telecinco?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-unitel" tvg-logo="https://playlatam.site/logos/canales/unitel_color.png?v=26" tvg-chno="38" group-title="Bolivia",Unitel La Paz · Bolivia
+https://playlatam.site/perelman/unitel?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-unitelscz" tvg-logo="https://playlatam.site/logos/canales/unitel_color.png?v=26" tvg-chno="39" group-title="Bolivia",Unitel Santa Cruz · Bolivia
+https://playlatam.site/perelman/unitelscz?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="pere-vixdeportes" tvg-logo="https://playlatam.site/logos/canales/vix_deportes_24_7_color.png?v=26" tvg-chno="40" group-title="México",ViX Deportes 24/7 · México
+https://playlatam.site/perelman/vixdeportes?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="677455fefc65" tvg-logo="https://playlatam.site/logos/canales/win_sports_color.png?v=26" tvg-chno="41" group-title="Colombia",Win Sports · Colombia
+https://playlatam.site/perelman/winsports?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="0215a1998d43" tvg-logo="https://playlatam.site/logos/canales/win_sports_plus_color.png?v=26" tvg-chno="42" group-title="Colombia",Win Sports Plus · Colombia
+https://playlatam.site/perelman/winsportsplus?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
+#EXTINF:-1 tvg-id="fijo_america_tarazona" tvg-logo="https://playlatam.site/logos/canales/america_tv_color.png?v=26" tvg-chno="43" group-title="Perú",America TV · Perú
+http://38.224.231.176:8000/play/a06q/index.m3u8|Referer=http%3A%2F%2F38.224.231.176%3A8000%2Fplay%2Fa06q%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_america_ar_2" tvg-logo="https://playlatam.site/logos/canales/america_tv_argentina_color.png?v=26" tvg-chno="44" group-title="Argentina",América · Argentina
+http://45.188.229.33:8000/play/a1au/index.m3u8|Referer=http%3A%2F%2F45.188.229.33%3A8000%2Fplay%2Fa1au%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_antena7_do" tvg-logo="https://playlatam.site/logos/canales/antena_7_rd_color.png?v=26" tvg-chno="45" group-title="República Dominicana",Antena 7 · República Dominicana
+https://d1jagpxpm5efql.cloudfront.net/1_3/index.m3u8|Referer=https%3A%2F%2Fd1jagpxpm5efql.cloudfront.net%2F1_3%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_multicable_hn" tvg-logo="https://playlatam.site/logos/canales/atv_honduras_color.png?v=26" tvg-chno="46" group-title="Honduras",ATV · Honduras
+http://45.166.93.156:9999/play/a009/index.m3u8|Referer=http%3A%2F%2F45.166.93.156%3A9999%2Fplay%2Fa009%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_atv_conex" tvg-logo="https://playlatam.site/logos/canales/atv_peru_color.png?v=26" tvg-chno="47" group-title="Perú",ATV · Perú
+http://38.190.100.202:8000/play/a05k/index.m3u8|Referer=http%3A%2F%2F38.190.100.202%3A8000%2Fplay%2Fa05k%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_atvplus_conex" tvg-logo="https://playlatam.site/logos/canales/atv_plus_peru_color.png?v=26" tvg-chno="48" group-title="Perú",ATV+ · Perú
+http://38.190.100.202:8000/play/a05f/index.m3u8|Referer=http%3A%2F%2F38.190.100.202%3A8000%2Fplay%2Fa05f%2Findex.m3u8
+#EXTINF:-1 tvg-id="ins-74" tvg-logo="https://playlatam.site/logos/canales/aym_sports_2_color.png?v=26" tvg-chno="49" group-title="México",AYM Sports 2 · México
+https://edge2.candyshop.st/live3/H74/index.m3u8?st=FzARQglkGSfgkm1AT6AZ2w&e=1798273211
+#EXTINF:-1 tvg-id="fijo_aym_sports" tvg-logo="https://playlatam.site/logos/canales/aym_sports_3_color.png?v=26" tvg-chno="50" group-title="México",AYM Sports 3 · México
+https://thm-it-roku.otteravision.com/thm/it/it.m3u8|Referer=https%3A%2F%2Fthm-it-roku.otteravision.com%2Fthm%2Fit%2Fit.m3u8
+#EXTINF:-1 tvg-id="fijo_azteca_gt_8" tvg-logo="https://playlatam.site/logos/canales/azteca_guatemala_color.png?v=26" tvg-chno="52" group-title="Guatemala",Azteca Guatemala
+http://45.226.205.96:48000/play/a0fz/index.m3u8|Referer=http%3A%2F%2F45.226.205.96%3A48000%2Fplay%2Fa0fz%2Findex.m3u8
+#EXTINF:-1 tvg-id="c27985c89a36" tvg-logo="https://playlatam.site/logos/canales/azteca_internacional_color.png?v=26" tvg-chno="53" group-title="México",Azteca Internacional · México
+https://azt-mun.otteravision.com/azt/mun/mun.m3u8|Referer=https%3A%2F%2Fwww.parsatv.com%2Fembed.php%3Fname%3DAzteca-Internacional%26auto%3Dfalse
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
+#EXTINF:-1 tvg-id="td-117" tvg-logo="https://playlatam.site/logos/canales/bein_sports_color.png?v=26" tvg-chno="55" group-title="Deporte",beIN Sports Ñ · USA
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd
+#EXTINF:-1 tvg-id="fijo_beisbolplay" tvg-logo="https://playlatam.site/logos/canales/beisbolplay_color.png?v=26" tvg-chno="56" group-title="República Dominicana",BeisbolPlay
+http://168.228.194.242:48002/play/a12l/index.m3u8|Referer=http%3A%2F%2F168.228.194.242%3A48002%2Fplay%2Fa12l%2Findex.m3u8
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=18ebe4e0e59f5ff07ed9879c4c0e0008:e172cb6887761bf883aa925e173e7b67
+#EXTINF:-1 tvg-id="geespy-bein-sports-bein-sports-bfc17919a6" tvg-logo="https://playlatam.site/logos/canales/billiard_tv_color.png?v=26" tvg-chno="57" group-title="BeIN Sports",Billiard TV · USA
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/2idyuu2ecl/out/v1/8b521304de804ce5a5ac4ff27eb85eb3/cenc.mpd
+#EXTINF:-1 tvg-id="fijo_canal1_co_10" tvg-logo="https://playlatam.site/logos/canales/canal_1_colombia_color.png?v=26" tvg-chno="58" group-title="Colombia",Canal 1 · Colombia
+http://45.226.205.96:48000/play/a03x/index.m3u8|Referer=http%3A%2F%2F45.226.205.96%3A48000%2Fplay%2Fa03x%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_canal13_cr_5" tvg-logo="https://playlatam.site/logos/canales/canal_13_color.png?v=26" tvg-chno="59" group-title="Costa Rica",Canal 13 · Costa Rica
+http://181.78.106.127:5000/play/a0of/index.m3u8|Referer=http%3A%2F%2F181.78.106.127%3A5000%2Fplay%2Fa0of%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_canal2_sv_2" tvg-logo="https://playlatam.site/logos/canales/canal_2_el_salvador_color.png?v=26" tvg-chno="60" group-title="El Salvador",Canal 2 · El Salvador
+http://181.119.177.253:8000/play/a06f/index.m3u8|Referer=http%3A%2F%2F181.119.177.253%3A8000%2Fplay%2Fa06f%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_canal4_sv_4" tvg-logo="https://playlatam.site/logos/canales/canal_4_el_salvador_color.png?v=26" tvg-chno="61" group-title="El Salvador",Canal 4 · El Salvador
+http://45.166.93.156:9999/play/a0hp/index.m3u8|Referer=http%3A%2F%2F45.166.93.156%3A9999%2Fplay%2Fa0hp%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_canal6_sv_5" tvg-logo="https://playlatam.site/logos/canales/canal_6_el_salvador_color.png?v=26" tvg-chno="62" group-title="El Salvador",Canal 6 · El Salvador
+http://45.166.93.156:9999/play/a0ef/index.m3u8|Referer=http%3A%2F%2F45.166.93.156%3A9999%2Fplay%2Fa0ef%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_canal10_sv_2" tvg-logo="https://playlatam.site/logos/canales/canal_10_el_salvador_color.png?v=26" tvg-chno="63" group-title="El Salvador",Canal 10 · El Salvador
+http://190.123.76.22:8002/play/a066/index.m3u8|Referer=http%3A%2F%2F190.123.76.22%3A8002%2Fplay%2Fa066%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_canal12_sv_6" tvg-logo="https://playlatam.site/logos/canales/canal_12_el_salvador_color.png?v=26" tvg-chno="64" group-title="El Salvador",Canal 12 · El Salvador
+http://45.166.93.156:9999/play/a0eg/index.m3u8|Referer=http%3A%2F%2F45.166.93.156%3A9999%2Fplay%2Fa0eg%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_canal3_gt" tvg-logo="https://playlatam.site/logos/canales/canal_3_guatemala_color.png?v=26" tvg-chno="65" group-title="Guatemala",Canal 3 · Guatemala
+http://45.166.93.156:9999/play/a07j/index.m3u8|Referer=http%3A%2F%2F45.166.93.156%3A9999%2Fplay%2Fa07j%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_canal7_gt_7" tvg-logo="https://playlatam.site/logos/canales/canal_7_guatemala_color.png?v=26" tvg-chno="66" group-title="Guatemala",Canal 7 · Guatemala
+http://45.171.64.30:6060/play/a060/index.m3u8|Referer=http%3A%2F%2F45.171.64.30%3A6060%2Fplay%2Fa060%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_canal11_gt_7" tvg-logo="https://playlatam.site/logos/canales/canal_11_guatemala_color.png?v=26" tvg-chno="67" group-title="Guatemala",Canal 11 · Guatemala
+http://45.171.64.30:6060/play/1ca1/index.m3u8|Referer=http%3A%2F%2F45.171.64.30%3A6060%2Fplay%2F1ca1%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_canal13_gt" tvg-logo="https://playlatam.site/logos/canales/canal_13_guatemala_color.png?v=26" tvg-chno="68" group-title="Guatemala",Canal 13 · Guatemala
+http://181.119.177.253:8000/play/a033/index.m3u8|Referer=http%3A%2F%2F181.119.177.253%3A8000%2Fplay%2Fa033%2Findex.m3u8
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4
+#EXTINF:-1 tvg-id="f40e306cd208" tvg-logo="https://playlatam.site/logos/canales/canal_5_color.png?v=26" tvg-chno="69" group-title="México",Canal 5 · México
+https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd
+#EXTINF:-1 tvg-id="fijo_canaln_megaandina" tvg-logo="https://playlatam.site/logos/canales/canal_n_peru_color.png?v=26" tvg-chno="70" group-title="Perú",Canal N · Perú
+http://45.186.254.75:8000/play/a0ev/index.m3u8|Referer=http%3A%2F%2F45.186.254.75%3A8000%2Fplay%2Fa0ev%2Findex.m3u8
+#EXTINF:-1 tvg-id="caracol-vivo-normal" tvg-logo="https://playlatam.site/logos/canales/caracol_color.png?v=26" tvg-chno="71" group-title="Colombia",Caracol TV · Colombia
+https://playlatam.site/caracol/normal.m3u8
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4
+#EXTINF:-1 tvg-id="geespy-laliga-tv-laliga-tv-009bec15ad" tvg-logo="https://playlatam.site/logos/canales/cazetv_color.png?v=26" tvg-chno="72" group-title="Brasil",CazéTV · Brasil
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?
+#EXTINF:-1 tvg-id="fijo_cdn_deportes_do" tvg-logo="https://playlatam.site/logos/canales/cdn_deportes_rd_color.png?v=26" tvg-chno="73" group-title="República Dominicana",CDN Deportes · República Dominicana
+http://181.119.177.253:8000/play/a064/index.m3u8|Referer=http%3A%2F%2F181.119.177.253%3A8000%2Fplay%2Fa064%2Findex.m3u8
+#EXTINF:-1 tvg-id="2957a252bb66" tvg-logo="https://playlatam.site/logos/canales/claro_sports_color.png?v=26" tvg-chno="74" group-title="Deporte",Claro Sports
+https://khala.futvivosk.com/global/claro1/index.m3u8?ip=65.21.29.102&token=4d5c343cadd2a58da34cd9ba5347c2f0324219df-1e-1798309435-1798255435|Referer=https%3A%2F%2Fstreamxhd.com%2Flive1.php%3Fstream%3Dclaro1
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=99f2d8b38451875101393cfda6cc5e77:3d32bdfa5fe52cf74567eb20716b5a65
+#EXTINF:-1 tvg-id="geespy-tudn-tudn-ca24dbd70e" tvg-logo="https://playlatam.site/logos/canales/DAZN_Ringside_color.png?v=26" tvg-chno="76" group-title="Tudn",DAZN Ringside
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/3akahygf9y/out/v1/cc0ca029222b46b3a36e610e0a85fe91/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=00fc29c4bcd3455592b7fc2494ac59c6:dfda9f171bdaa93b17b8a240350f895c
+#EXTINF:-1 tvg-id="deporagenda-dbike" tvg-logo="https://playlatam.site/logos/canales/DBike_espana_color.png?v=26" tvg-chno="77" group-title="España",DBike · España
+https://cache2.zapitv.com/live/eds_c2/DBIKE/dash_live_ez/DBIKE.mpd|Referer=https%3A%2F%2Fwww.izzigo.tv%2F
+#EXTINF:-1 tvg-id="fijo_digital15_do" tvg-logo="https://playlatam.site/logos/canales/digital_15_rd_color.png?v=26" tvg-chno="78" group-title="República Dominicana",Digital 15 · República Dominicana
+http://181.119.177.253:8000/play/a063/index.m3u8|Referer=http%3A%2F%2F181.119.177.253%3A8000%2Fplay%2Fa063%2Findex.m3u8
+#EXTINF:-1 tvg-id="75bd2ce6d735" tvg-logo="https://playlatam.site/logos/canales/dsports_2_color.png?v=26" tvg-chno="79" group-title="Deporte",DirecTV Sports 2 · España
+https://khala.futvivosk.com/global/dsports2/index.m3u8?ip=65.21.29.102&token=d9ed21cddc3ba6574164941c1234e34d3fb975e2-77-1798309435-1798255435|Referer=https%3A%2F%2Fstreamxhd.com%2Flive1.php%3Fstream%3Ddsports2
+#EXTINF:-1 tvg-id="7d9bd22240c1" tvg-logo="https://playlatam.site/logos/canales/dsports_plus_color.png?v=26" tvg-chno="80" group-title="Deporte",DirecTV Sports Plus +
+https://khala.futvivosk.com/global/dsportsplus/index.m3u8?ip=65.21.29.102&token=66b2f104f3309c56d3f1850560833f69a0f1fb88-33-1798309438-1798255438|Referer=https%3A%2F%2Fstreamxhd.com%2Flive1.php%3Fstream%3Ddsportsplus
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d07dd2d8456e3b59acf9ae00379b8bfa:5d75d58fac3ba91e20a024b268ac964f
+#EXTINF:-1 tvg-id="flow-uy-dsports-dgo" tvg-logo="https://playlatam.site/logos/canales/dsports_color.png?v=26" tvg-chno="81" group-title="Uruguay",DSports · Uruguay
+https://099ed2f3014c41e78f3c7bc29b21bc11.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1062/1062_DIRECTV_SPORTS_URU_DASH/manifest.mpd|Referer=https%3A%2F%2Fwww.directvgo.com%2F
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=92276502874723db2653c265004e5077:97c6976f712cdbe5dba474a2588f7f73
+#EXTINF:-1 tvg-id="deporagenda-ecuavisa" tvg-logo="https://playlatam.site/logos/canales/ecuavisa_color.png?v=26" tvg-chno="82" group-title="Ecuador",Ecuavisa · Ecuador
+https://jireh-4-hls-video-us-isp.dps.live/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist.m3u8?dpssid=21d660217bd919d57843b3112d8b8e6b&sid=ba5t1l1xb21069822309682b8bfcf0bb7&ndvc=0|Referer=https%3A%2F%2Fnowtv.express.com.ar%2F
+#EXTINF:-1 tvg-id="fijo_elnueve_ar_2" tvg-logo="https://playlatam.site/logos/canales/el_nueve_argentina_color.png?v=26" tvg-chno="83" group-title="Argentina",El Nueve · Argentina
+http://45.188.229.33:8000/play/a1aw/index.m3u8|Referer=http%3A%2F%2F45.188.229.33%3A8000%2Fplay%2Fa1aw%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_eltrece_ar_2" tvg-logo="https://playlatam.site/logos/canales/el_trece_color.png?v=26" tvg-chno="84" group-title="Argentina",El Trece · Argentina
+http://45.188.229.33:8000/play/a1dk/index.m3u8|Referer=http%3A%2F%2F45.188.229.33%3A8000%2Fplay%2Fa1dk%2Findex.m3u8
+#EXTINF:-1 tvg-id="b3430faae243" tvg-logo="https://playlatam.site/logos/canales/ESPN_color.png?v=26" tvg-chno="85" group-title="Colombia",ESPN · Colombia
+https://edge1.candyshop.st/live3/H87/index.m3u8?st=ix1Alj9OvypMoNkl2GzFgw&e=1798275229|Referer=https%3A%2F%2Fxstream.st%2F
+#EXTINF:-1 tvg-id="f59263e13798" tvg-logo="https://playlatam.site/logos/canales/ESPN_Deportes_color.png?v=26" tvg-chno="86" group-title="Deporte",ESPN DEPORTES · USA
+https://khala.futvivosk.com/global/espndeportes/index.m3u8?ip=65.21.29.102&token=410bbb2ea2b9b86da81f563b8b08e52d000da452-c9-1798309438-1798255438|Referer=https%3A%2F%2Fstreamxhd.com%2Flive1.php%3Fstream%3Despndeportes
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+#EXTINF:-1 tvg-id="deporagenda-espnd" tvg-logo="https://playlatam.site/logos/canales/ESPN_Deportes_color.png?v=26" tvg-chno="87" group-title="Usa",ESPN Deportes · USA
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+#EXTINF:-1 tvg-id="1ca59dddab0e" tvg-logo="https://playlatam.site/logos/canales/ESPN_color.png?v=26" tvg-chno="88" group-title="México",ESPN · México
+https://edge1.candyshop.st/live3/H97/index.m3u8?st=u7sjcglItI_USz6m5GTGXw&e=1798272623
+#EXTINF:-1 tvg-id="3bbbeff23dcf" tvg-logo="https://playlatam.site/logos/canales/ESPN_2_color.png?v=26" tvg-chno="89" group-title="México",ESPN 2 · México
+https://edge1.candyshop.st/live3/H98/index.m3u8?st=P9bet1iKQeB33BAcR0mNrw&e=1798272636
+#EXTINF:-1 tvg-id="6d37e9b1bbca" tvg-logo="https://playlatam.site/logos/canales/ESPN_3_color.png?v=26" tvg-chno="90" group-title="México",ESPN 3 · México
+https://edge3.candyshop.st/live3/H99/index.m3u8?st=AdbVaCrkaf1Wl4SDKuZCfA&e=1798272649
+#EXTINF:-1 tvg-id="1226668d6a5c" tvg-logo="https://playlatam.site/logos/canales/ESPN_4_color.png?v=26" tvg-chno="91" group-title="México",ESPN 4 · México
+https://12.ftlly.com:443/espn4mx/mono.m3u8?token=152ae8e714fd7bb1b359711cd31ed1d1433c6761-e3-1798281545-1798263545|Referer=https%3A%2F%2Ftvf90.com%2F5.php%3Fstream%3Despn4mx
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0f4751abc997473d9138d17b5944be04:a0aefedd2376a54b8b50f9b7c2d50ac7
+#EXTINF:-1 tvg-id="deporagenda-eurosport-1" tvg-logo="https://playlatam.site/logos/canales/Eurosport_1_color.png?v=26" tvg-chno="93" group-title="España",Eurosport 1 · España
+https://cache07.zapitv.com/live/eds_c2/eurosport_1_hd/dash_live_ez/eurosport_1_hd.mpd|Referer=https%3A%2F%2Fcutv-wp0.cdn.telefonica.com%2F
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e369d9ab101d4b60ba13c0384f503528:041e35e31381521b3398af5c6dd99414
+#EXTINF:-1 tvg-id="deporagenda-eurosport-2" tvg-logo="https://playlatam.site/logos/canales/Eurosport_2_color.png?v=26" tvg-chno="94" group-title="España",EUROSPORT 2 · España
+https://cache07.zapitv.com/live/eds_c2/eurosport_2_hd/dash_live_ez/eurosport_2_hd.mpd|Referer=https%3A%2F%2Fcutv-wp0.cdn.telefonica.com%2F
+#EXTINF:-1 tvg-id="fijo_exitosa_megaandina" tvg-logo="https://playlatam.site/logos/canales/exitosa_peru_color.png?v=26" tvg-chno="95" group-title="Perú",Exitosa · Perú
+http://45.186.254.75:8000/play/a0c8/index.m3u8|Referer=http%3A%2F%2F45.186.254.75%3A8000%2Fplay%2Fa0c8%2Findex.m3u8
+#EXTINF:-1 tvg-id="tvbol-23402133" tvg-logo="" tvg-chno="96" group-title="Bolivia",Facetas Deportivas Tv · Bolivia
+https://master.tucableip.com/ftvcable/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="geespy-fifa--fifa-f3f166fefd" tvg-logo="https://playlatam.site/logos/canales/fifa_plus_color.png?v=26" tvg-chno="97" group-title="Fifa+",FIFA+ 1
+https://2269f743.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/VmlkYWEtdXNfRklGQVBsdXNFbmdsaXNoX0hMUw/playlist.m3u8
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=26977ba93795552a60559679ab740b38:e75175191d0ed494da3dec258bbfd74f
+#EXTINF:-1 tvg-id="geespy-fifa--fifa-e5b3da362d" tvg-logo="https://playlatam.site/logos/canales/fifa_plus_color.png?v=26" tvg-chno="98" group-title="Fifa+",FIFA+ 3
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/filihyb6x1/out/v1/e2b737b02ca046729b34f0594a611494/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b74568d74a6d7f5d2a07d903f820cdb1:ea92e2f4ec746aa5e64fd9c4fc6ed3e9
+#EXTINF:-1 tvg-id="geespy-laliga-hypermotion-laliga-hypermotion-091f79effa" tvg-logo="https://playlatam.site/logos/canales/FloHockey_color.png?v=26" tvg-chno="99" group-title="Laliga Hypermotion",FloHockey · USA
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kxpg5rl6v6/out/v1/8f60215ae257441e8b1cbe44c31839b1/cenc.mpd
+#EXTINF:-1 tvg-id="fijo_fox_cr_6" tvg-logo="https://playlatam.site/logos/canales/fox_color.png?v=26" tvg-chno="100" group-title="Costa Rica",FOX · Centroamérica
+http://181.119.177.253:8000/play/a0cy/index.m3u8|Referer=http%3A%2F%2F181.119.177.253%3A8000%2Fplay%2Fa0cy%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_foxplus_cr" tvg-logo="https://playlatam.site/logos/canales/fox_plus_color.png?v=26" tvg-chno="101" group-title="Costa Rica",FOX+ · Costa Rica
+http://45.166.93.156:9999/play/a008/index.m3u8|Referer=http%3A%2F%2F45.166.93.156%3A9999%2Fplay%2Fa008%2Findex.m3u8
+#EXTINF:-1 tvg-id="0750df92a49e" tvg-logo="https://playlatam.site/logos/canales/FOX_Deportes_color.png?v=26" tvg-chno="102" group-title="Usa",FOX Deportes · USA
+https://khala.futvivosk.com/global/fox_deportes_usa/index.m3u8?ip=65.21.29.102&token=96ef6e6f64fe7e6785706e7a3bec60ccfecf43f5-34-1798309896-1798255896|Referer=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Dfox_deportes_usa
+#EXTINF:-1 tvg-id="fijo_fox_sv_5" tvg-logo="https://playlatam.site/logos/canales/fox_color.png?v=26" tvg-chno="103" group-title="El Salvador",FOX · El Salvador
+http://45.166.93.156:9999/play/a006/index.m3u8|Referer=http%3A%2F%2F45.166.93.156%3A9999%2Fplay%2Fa006%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_fox_gt_8" tvg-logo="https://playlatam.site/logos/canales/fox_guatemala_color.png?v=26" tvg-chno="104" group-title="Guatemala",FOX · Guatemala
+http://45.166.93.156:9999/play/a005/index.m3u8|Referer=http%3A%2F%2F45.166.93.156%3A9999%2Fplay%2Fa005%2Findex.m3u8
+#EXTINF:-1 tvg-id="d3a5833e351d" tvg-logo="https://playlatam.site/logos/canales/fox_sports_argentina_color.png?v=26" tvg-chno="105" group-title="Argentina",FOX Sports · Argentina
+https://candyshop.st/live3/H78/index.m3u8?st=t0SsPj3WhNgcQLbVTHygTA&e=1798272099
+#EXTINF:-1 tvg-id="71af72caaf71" tvg-logo="https://playlatam.site/logos/canales/fox_sports_2_argentina_color.png?v=26" tvg-chno="106" group-title="Argentina",FOX Sports 2 · Argentina
+https://edge3.candyshop.st/live3/H79/index.m3u8?st=t0PJ1oBcc6e5m9pxJE2WOA&e=1798271745
+#EXTINF:-1 tvg-id="3e20d3e33c24" tvg-logo="https://playlatam.site/logos/canales/fox_sports_3_argentina_color.png?v=26" tvg-chno="107" group-title="Latinoamérica",FOX Sports 3 · Argentina
+https://edge3.candyshop.st/live3/H80/index.m3u8?st=IZXFIkH6roOW-kfKeSqJZA&e=1798275229
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426
+#EXTINF:-1 tvg-id="deporagenda-fox-sports-premium" tvg-logo="https://playlatam.site/logos/canales/Fox_Sports_Premium_color.png?v=26" tvg-chno="108" group-title="México",FOX Sports PREMIUM · México
+https://ottb.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd|Referer=https%3A%2F%2Fnowtv.express.com.ar%2F
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=42f72c025dd53039244adc13b7e31dad:a7bd941a19f6dd14f3004a623a6ad3a1
+#EXTINF:-1 tvg-id="deporagenda-cagla" tvg-logo="https://playlatam.site/logos/canales/Fubo_sports_network_color.png?v=26" tvg-chno="109" group-title="Usa",Fubo Sports Network · USA
+https://a96aivottlinear-a.akamaihd.net/OTTB/lhr-nitro/live/clients/dash/enc/1wlv9dr4vx/out/v1/632322be5f1047acb2472f90f8857182/cenc.mpd|Referer=https%3A%2F%2Fsporturbo.link%2F
+#EXTINF:-1 tvg-id="fijo_futv_cr_10" tvg-logo="https://playlatam.site/logos/canales/futv_color.png?v=26" tvg-chno="110" group-title="Costa Rica",FUTV · Costa Rica
+http://181.119.177.253:8000/play/a0cj/index.m3u8|Referer=http%3A%2F%2F181.119.177.253%3A8000%2Fplay%2Fa0cj%2Findex.m3u8
+#EXTINF:-1 tvg-id="tvbol-34584582" tvg-logo="https://playlatam.site/logos/canales/gigavision_color.png?v=26" tvg-chno="111" group-title="Bolivia",Gigavision · Bolivia
+https://tv2.bitstreaming.net:3576/live/gigavisionlplive.m3u8
+#EXTINF:-1 tvg-id="fijo_globaltv_megaandina" tvg-logo="https://playlatam.site/logos/canales/global_tv_peru_color.png?v=26" tvg-chno="112" group-title="Perú",Global TV · Perú
+http://45.186.254.75:8000/play/a09q/index.m3u8|Referer=http%3A%2F%2F45.186.254.75%3A8000%2Fplay%2Fa09q%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_globovision_ve" tvg-logo="https://playlatam.site/logos/canales/globovision_venezuela_color.png?v=26" tvg-chno="113" group-title="Venezuela",Globovisión · Venezuela
+https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8|Referer=https%3A%2F%2F59d39900ebfb8.streamlock.net%2Fglobo-720p%2Fglobo-720p%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="fijo_guatevision_gt_7" tvg-logo="https://playlatam.site/logos/canales/guatevision_guatemala_color.png?v=26" tvg-chno="114" group-title="Guatemala",Guatevisión · Guatemala
+http://181.119.177.253:8000/play/a013/index.m3u8|Referer=http%3A%2F%2F181.119.177.253%3A8000%2Fplay%2Fa013%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_hch_hn" tvg-logo="https://playlatam.site/logos/canales/hch_honduras_color.png?v=26" tvg-chno="115" group-title="Honduras",HCH · Honduras
+http://45.166.93.156:9999/play/a0cj/index.m3u8|Referer=http%3A%2F%2F45.166.93.156%3A9999%2Fplay%2Fa0cj%2Findex.m3u8
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5074c30651ee4ffc94652310ce05ebf5:b20b4544d29dc66075788edbf99f494e
+#EXTINF:-1 tvg-id="deporagenda-iberalia-caza" tvg-logo="https://playlatam.site/logos/canales/iberalia_color.png?v=26" tvg-chno="116" group-title="España",Iberalia Caza · España
+https://cache2.zapitv.com/live/eds_c2/iberalia_caza/dash_live_ez/iberalia_caza.mpd|Referer=https%3A%2F%2Fwww.izzigo.tv%2F
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5bf77b5631114d7faca05fcffc2f110d:459da3f93f2f74a0bbbc6c546ca9a208
+#EXTINF:-1 tvg-id="deporagenda-iberalia" tvg-logo="https://playlatam.site/logos/canales/iberalia_color.png?v=26" tvg-chno="117" group-title="España",Iberalia · España
+https://cache2.zapitv.com/live/eds_c2/iberalia/dash_live_ez/iberalia.mpd|Referer=https%3A%2F%2Fwww.izzigo.tv%2F
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a0e3f849a41f43a999d98c22e621ff69:cea756a7313bbac55fe0ed4114320f03
+#EXTINF:-1 tvg-id="deporagenda-iberalia-pezca" tvg-logo="https://playlatam.site/logos/canales/iberalia_color.png?v=26" tvg-chno="118" group-title="España",Iberalia Pesca · España
+https://cache2.zapitv.com/live/eds_c2/iberalia_pesca/dash_live_ez/iberalia_pesca.mpd|Referer=https%3A%2F%2Fwww.izzigo.tv%2F
+#EXTINF:-1 tvg-id="fijo_latoratv_do" tvg-logo="https://playlatam.site/logos/canales/la_tora_tv_rd_color.png?v=26" tvg-chno="119" group-title="República Dominicana",La Tora TV · República Dominicana
+https://streamtv.wnetwork.app/latoratv.m3u8|Referer=https%3A%2F%2Fstreamtv.wnetwork.app%2Flatoratv.m3u8
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5fc8da8b94c447468ffe392157f8c75e:333b934fdde4c1ee87e7f1c5dac4cb8f
+#EXTINF:-1 tvg-id="deporagenda-hypermotion-2" tvg-logo="https://playlatam.site/logos/canales/laliga_tv_hypermotion_2_color.png?v=26" tvg-chno="120" group-title="España",Laliga Hypermotion 2 · España
+https://cache2.zapitv.com/live/eds_c2/HYPERMOTION2/dash_live_ez/HYPERMOTION2.mpd|Referer=https%3A%2F%2Fwww.izzigo.tv%2F
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+#EXTINF:-1 tvg-id="deporagenda-hypermotion-1" tvg-logo="https://playlatam.site/logos/canales/laliga_tv_hypermotion_color.png?v=26" tvg-chno="121" group-title="España",LaLiga TV Hypermotion · España
+https://cache2.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd|Referer=https%3A%2F%2Fwww.izzigo.tv%2F
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=9850bd2ac5d9089ce920ca127e67aa57:8561d5b02983577886cf1f40aed3a8fe
+#EXTINF:-1 tvg-id="deporagenda-azteca-7" tvg-logo="https://playlatam.site/logos/canales/las_estrellas_color.png?v=26" tvg-chno="122" group-title="México",Las Estrellas · México
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ep2x5rkrf5/out/v1/4e18b1b6cb5a48e19b5062e782008c4e/cenc.mpd|Referer=https%3A%2F%2Fwww.primevideo.com%2F
+#EXTINF:-1 tvg-id="879cb0f5765e" tvg-logo="https://playlatam.site/logos/canales/latina_color.png?v=26" tvg-chno="123" group-title="Perú",LATINA · Perú
+http://45.5.57.58:8000/play/a05s/index.m3u8|Referer=http%3A%2F%2F45.5.57.58%3A8000%2Fplay%2Fa05s%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_lunatv_do" tvg-logo="https://playlatam.site/logos/canales/luna_tv_rd_color.png?v=26" tvg-chno="124" group-title="República Dominicana",Luna TV · República Dominicana
+https://stream.lunatv.do/hls/prueba.m3u8|Referer=https%3A%2F%2Fstream.lunatv.do%2Fhls%2Fprueba.m3u8
+#EXTINF:-1 tvg-id="ea004ba1d7d7" tvg-logo="https://playlatam.site/logos/canales/Movistar_Deportes_peru_color.png?v=26" tvg-chno="125" group-title="Perú",Movistar Deportes · Perú
+https://14.ftlly.com:443/movistar/mono.m3u8?token=94eb9b499be8eec6bccc3166fbf8e6d57d788423-1d-1798281568-1798263568|Referer=https%3A%2F%2Ftvf90.com%2F5.php%3Fstream%3Dmovistar
+#EXTINF:-1 tvg-id="dl-435" tvg-logo="https://playlatam.site/logos/canales/movistar_liga_de_campeones_color.png?v=26" tvg-chno="129" group-title="España",Movistar Liga de Campeones · España
+https://candyshop.st/live3/H161/index.m3u8?st=LU5xssKCl1cmpHBNV_MnZg&e=1798275723
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2fbdaa3bea0d0323ae011b318d1db716:8726ef7eaf5b9dce15fb6aa9f80bd53f
+#EXTINF:-1 tvg-id="d6c0bea0646d" tvg-logo="https://playlatam.site/logos/canales/nacion_deportes_mexico_color.png?v=26" tvg-chno="130" group-title="México",Nación Deportes · México
+https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/oboxe53wyo/out/v1/f7892a9d706d419a846d738fa22ea33e/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8836fb04d62dc64c9f8a39ef8640d5eb:d4f05ce56c5231b7cdf53455bea58621
+#EXTINF:-1 tvg-id="e78d197999c2" tvg-logo="https://playlatam.site/logos/canales/nacion_deportes_2_mexico_color.png?v=26" tvg-chno="131" group-title="México",Nación Deportes 2 · México
+https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=11c8c1c2ef0385cf1e64d44bb9c3a395:5769730ffbdc4b2fd8945929d9ace063
+#EXTINF:-1 tvg-id="deporagenda-fox-sports-3-mx" tvg-logo="https://playlatam.site/logos/canales/nacion_deportes_3_mexico_color.png?v=26" tvg-chno="132" group-title="México",Nación Deportes 3 · México
+https://ottb.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/wybgz0orr8/out/v1/2f6d1612abd44f5883917f8a585b955f/cenc.mpd|Referer=https%3A%2F%2Fnowtv.express.com.ar%2F
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d
+#EXTINF:-1 tvg-id="geespy-tudn-tudn-144805e7dd" tvg-logo="https://playlatam.site/logos/canales/one_championship_color.png?v=26" tvg-chno="133" group-title="Tudn",ONE Championship
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/glqgccsvmt/out/v1/fe4f9d2a0a86421c8f497c1fefed9fea/cenc.mpd
+#EXTINF:-1 tvg-id="fijo_ovacion_tv_pe" tvg-logo="https://playlatam.site/logos/canales/ovacion_tv_peru_color.png?v=26" tvg-chno="134" group-title="Perú",Ovación TV · Perú
+http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8|Referer=http%3A%2F%2Fcdn2.ujjina.com%3A1935%2Fiptvovacion1%2Fliveovacion1tv%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="fijo_panamericana_jeapc" tvg-logo="https://playlatam.site/logos/canales/panamericana_peru_color.png?v=26" tvg-chno="135" group-title="Perú",Panamericana · Perú
+http://181.224.255.210:8001/play/a0s5/index.m3u8|Referer=http%3A%2F%2F181.224.255.210%3A8001%2Fplay%2Fa0s5%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_paraguay_tv_py" tvg-logo="https://playlatam.site/logos/canales/paraguay_tv_paraguay_color.png?v=26" tvg-chno="136" group-title="Paraguay",Paraguay TV · Paraguay
+https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8|Referer=https%3A%2F%2Fstream.paraguaytv.gov.py%2Fmemfs%2Fbbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8
+#EXTINF:-1 tvg-id="fijo_pbo_tarazona" tvg-logo="https://playlatam.site/logos/canales/pbo_peru_color.png?v=26" tvg-chno="137" group-title="Perú",PBO · Perú
+http://38.224.231.176:8000/play/a0e7/index.m3u8|Referer=http%3A%2F%2F38.224.231.176%3A8000%2Fplay%2Fa0e7%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_promar_ve" tvg-logo="https://playlatam.site/logos/canales/promar_tv_venezuela_color.png?v=26" tvg-chno="138" group-title="Venezuela",Promar TV · Venezuela
+https://vcp.myplaytv.com/promar/promar/playlist.m3u8|Referer=https%3A%2F%2Fvcp.myplaytv.com%2Fpromar%2Fpromar%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="fijo_rcn_co" tvg-logo="https://playlatam.site/logos/canales/rcn_colombia_color.png?v=26" tvg-chno="139" group-title="Colombia",RCN · Colombia
+http://181.78.8.199:8000/play/a0jy/index.m3u8|Referer=http%3A%2F%2F181.78.8.199%3A8000%2Fplay%2Fa0jy%2Findex.m3u8
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d02d668629134c34a699bd2ee7c5c532:cc7186c30eeafffe02c26ffab0bf61e2
+#EXTINF:-1 tvg-id="deporagenda-real-madrid-tv" tvg-logo="https://playlatam.site/logos/canales/real_madrid_tv_color.png?v=26" tvg-chno="140" group-title="España",Real Madrid TV 1 · España
+https://cache2.zapitv.com/live/eds_c2/real_madrid_tv_hd/dash_live_ez/real_madrid_tv_hd.mpd|Referer=https%3A%2F%2Fwww.izzigo.tv%2F
+#EXTINF:-1 tvg-id="td-553" tvg-logo="https://playlatam.site/logos/canales/real_madrid_tv_color.png?v=26" tvg-chno="141" group-title="Deporte",Real Madrid TV 2 · España
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
+#EXTINF:-1 tvg-id="fijo_dazn_redbull_es" tvg-logo="" tvg-chno="142" group-title="España",Red Bull TV · España
+https://playlatam.site/en-vivo/dazn/redbull/index.m3u8
+#EXTINF:-1 tvg-id="fijo_repretel4_cr_8" tvg-logo="https://playlatam.site/logos/canales/repretel_4_costa_rica_color.png?v=26" tvg-chno="143" group-title="Costa Rica",Repretel 4 · Costa Rica
+http://201.207.54.159:8000/play/a04s/index.m3u8|Referer=http%3A%2F%2F201.207.54.159%3A8000%2Fplay%2Fa04s%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_repretel6_cr_10" tvg-logo="https://playlatam.site/logos/canales/repretel_6_costa_rica_color.png?v=26" tvg-chno="144" group-title="Costa Rica",Repretel 6 · Costa Rica
+http://45.5.117.57:8999/play/a022/index.m3u8|Referer=http%3A%2F%2F45.5.117.57%3A8999%2Fplay%2Fa022%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_repretel11_cr_3" tvg-logo="https://playlatam.site/logos/canales/repretel_11_costa_rica_color.png?v=26" tvg-chno="145" group-title="Costa Rica",Repretel 11 · Costa Rica
+http://181.119.177.253:8000/play/a035/index.m3u8|Referer=http%3A%2F%2F181.119.177.253%3A8000%2Fplay%2Fa035%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_rnn_do" tvg-logo="https://playlatam.site/logos/canales/rnn_rd_color.png?v=26" tvg-chno="146" group-title="República Dominicana",RNN · República Dominicana
+https://live.obitv.com.do/canal27.m3u8|Referer=https%3A%2F%2Flive.obitv.com.do%2Fcanal27.m3u8
+#EXTINF:-1 tvg-id="panama-vivo-rpc" tvg-logo="https://playlatam.site/logos/canales/rpc_panama_color.png?v=26" tvg-chno="147" group-title="Panamá",RPC · Panamá
+https://dmxleo.dailymotion.com/cdn/manifest/video/xaf8dja.m3u8?auth=1798437250-2562-xn32m4ha-88de8a7debc5a3b75870d1efc0c1c9c9ue_vbGbdhG2adUGs-tr8usGbxzeBAGh9FgK0aHXdc7VvR9AEXrmNU4rq49gPV6ChOj2VqlmlgEX_EFc8PSVluYucoZK72Uu81RJKG_Ve1wC-rk2XSCxZFveQYBy1evQzieapfLiPSJvv8UoN62fIgGpM5S0GxsIZHRxC_Oa4hlCOg1-wYRZX35RGqlun_bI00g5-UxAFPqhjvSw9_TS7q4osGDXngAxQjCub2zP7DLGfdik82HBSSXA6U58SPscDqqbgd_11x47B7QzokWeqf-UJyQQwQf737-dmIDyJi23q-bqAkMQ0O1DGBiVjdYPhBhLq6yp4i6yjJtXV17LGLwpUqT_mexV0GRPT9LSzMCyuE81ZPA41DseS08tNIFP08o_vLZPuEPtAlP978SpOIMAM0lcYccfgdFVhnF-cj_5-sJmtY7VuW36lHN4a_cHHdDCD5YT19hFdbL3nLfEH3TdUO9VM9a1vMWEafH1GruQD6jqnidOD66MpYBJpqkTLIYFo3mdQV1PWA6cdApaEh1oPBmWaWAJ3O9FJdGQofHGyeUuyatJVWoOofWK6ehMEyMLfiX5AB-z1l91CLvbJL6WsYyoXK5jUkW8D-QrwQxhu1YuTuefhz1zZC0d2djy-h82D5xWFOnpecHjD2FhnoxmCLBHDGstHG5O_btdT5lQWbjOhEzlwWEmLlot9XXLvMvm23EiCC8KAw_VlYsGjCivN2HE5LfL3w1f62uGAfKKZnSSsHCyNRHJxw9d_BGJYLE_P-shgiqbYj2iTCI4HexlB9DU5XqaKwYD9ek4pcfeMWlH857F_QPHT3s2vR7xPNu37jQVyJ5bPGQYmCGqqMRGiz2Cstg0f60M9RXGScNTpbw5Xd4S5TqOki0T7-y78qK9vqBPNBhKOihVjmA0wDh24jp5rPsUu0Nj42HHtMEkyaGG5Vl5Yov-YupHSv9QRDWm2sXDM196pYfFlb7090A6JFNy0YTy7UhR-5MCCLvr-4NSjCgGFy7xbXcJjM7xO3I70Eiy0WFgHqH0WZc0MDF9mZQxpD9Gu0l9yVN3ohs8_1Yar4X4ccqIyhGJYJhmhN8XBr9Hl5jTnnMVLC2vBR8nC0osyFUMiHQAy41Wk5LGt9TOlgK1WLGHxIFQOCaeYc28jx6lAVpfPL7cGTxkWBa2k3OEQsre-v2zv2biRk5O4&af=[APIFRAMEWORKS]&vv=[VASTVERSIONS]&mm=[MEDIAMIME]&pbm=[PLAYBACKMETHODS]|Referer=https%3A%2F%2Fwww.dailymotion.com%2Fplayer%2Fmetadata%2Fvideo%2Fxaf8dja%3Fembedder%3Dhttps%253A%252F%252Fwww.rpctv.com%252Fendirecto
+#EXTINF:-1 tvg-id="fijo_rpp_megaandina" tvg-logo="https://playlatam.site/logos/canales/rpp_peru_color.png?v=26" tvg-chno="148" group-title="Perú",RPP · Perú
+http://181.224.255.210:8001/play/a0r8/index.m3u8|Referer=http%3A%2F%2F181.224.255.210%3A8001%2Fplay%2Fa0r8%2Findex.m3u8
+#EXTINF:-1 tvg-id="tvbol-14944166" tvg-logo="https://playlatam.site/logos/canales/rtp_bolivia_color.png?v=26" tvg-chno="149" group-title="Bolivia",Rtp · Bolivia
+https://rtp.noxun.net/hls/stream.m3u8
+#EXTINF:-1 tvg-id="fijo_rtvd_do" tvg-logo="https://playlatam.site/logos/canales/rtvd_rd_color.png?v=26" tvg-chno="150" group-title="República Dominicana",RTVD · República Dominicana
+https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8|Referer=https%3A%2F%2Fcdn.protvradiostream.com%2Fcanal4rd-1%2Fngrp%3Acanal4rd-1_all%2Fplaylist.m3u8
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6670dbc6eb97a1c7fc6395d952fb00b7:72a3574c534811db5a4804695a184221
+#EXTINF:-1 tvg-id="geespy-telemundo-telemundo-1d2e557bca" tvg-logo="https://playlatam.site/logos/canales/ryz_sports_network_color.png?v=26" tvg-chno="151" group-title="Telemundo",RYZ Sports Network · USA
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ed2ez0prtb/out/v1/811d58e2ba00485eb2a4d5724a2ba196/cenc.mpd
+#EXTINF:-1 tvg-id="fijo_snt_py_3" tvg-logo="https://playlatam.site/logos/canales/snt_paraguay_color.png?v=26" tvg-chno="152" group-title="Paraguay",SNT · Paraguay
+http://45.170.130.224:8000/play/a013/index.m3u8|Referer=http%3A%2F%2F45.170.130.224%3A8000%2Fplay%2Fa013%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_multicable_sula_hn" tvg-logo="https://playlatam.site/logos/canales/sula_tv_color.png?v=26" tvg-chno="153" group-title="Honduras",Sula TV · Honduras
+https://restreamer.multicable.hn/memfs/8a0f3d8a-0475-4169-89f2-f8facf11b723.m3u8|Referer=https%3A%2F%2Frestreamer.multicable.hn%2Fmemfs%2F8a0f3d8a-0475-4169-89f2-f8facf11b723.m3u8
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c71475de68524c9291453082538f92ee:6e16994e735c11a47e4f6045d39b9caf
+#EXTINF:-1 tvg-id="deporagenda-surf-vhannel" tvg-logo="https://playlatam.site/logos/canales/surf_channel_color.png?v=26" tvg-chno="154" group-title="España",Surf Channel · España
+https://cache2.zapitv.com/live/eds_c2/surf_channel/dash_live_ez/surf_channel.mpd|Referer=https%3A%2F%2Fwww.izzigo.tv%2F
+#EXTINF:-1 tvg-id="fijo_teleantillas_do" tvg-logo="https://playlatam.site/logos/canales/teleantillas_rd_color.png?v=26" tvg-chno="155" group-title="República Dominicana",Teleantillas · República Dominicana
+http://190.123.76.22:8002/play/a09s/index.m3u8|Referer=http%3A%2F%2F190.123.76.22%3A8002%2Fplay%2Fa09s%2Findex.m3u8
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=44e5bf3f27004e2ba35263ad9277f2c1:96578d7c374ae808ff811c4f236d0ca9
+#EXTINF:-1 tvg-id="deporagenda-teledeporte" tvg-logo="https://playlatam.site/logos/canales/teledeporte_color.png?v=26" tvg-chno="156" group-title="España",TELEDEPORTE · España
+https://cache1.zapitv.com/live/eds_c2/teledeporte_hd/dash_live_ez/teledeporte_hd.mpd|Referer=https%3A%2F%2Fnowtv.express.com.ar%2F
+#EXTINF:-1 tvg-id="7195fedc8b97" tvg-logo="https://playlatam.site/logos/canales/telefe_color.png?v=26" tvg-chno="157" group-title="Argentina",Telefe · Argentina
+http://45.188.229.33:8000/play/a1dm/index.m3u8|Referer=http%3A%2F%2F45.188.229.33%3A8000%2Fplay%2Fa1dm%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_telefuturo_py_5" tvg-logo="https://playlatam.site/logos/canales/telefuturo_paraguay_color.png?v=26" tvg-chno="158" group-title="Paraguay",Telefuturo · Paraguay
+http://45.170.130.224:8000/play/a014/index.m3u8|Referer=http%3A%2F%2F45.170.130.224%3A8000%2Fplay%2Fa014%2Findex.m3u8
+#EXTINF:-1 tvg-id="panama-vivo-telemetro" tvg-logo="https://playlatam.site/logos/canales/telemetro_panama_color.png?v=26" tvg-chno="159" group-title="Panamá",Telemetro · Panamá
+https://dmxleo.dailymotion.com/cdn/manifest/video/x8nlwwo.m3u8?auth=1798437249-2562-ku7wn3cp-87c649aaed8dfbf829e0fffee5603c99nhtz3sdQgy5Ae7Vb4Kg8Nwzx8cTh9pSsW4DIbHaWuhHTR7Gsj-h0bqechQLoN8URYugnv8LwvrrICJaZvxcGpCx80u5c55OO8fqppF8QHLQ18vjAC4rZYQ2qW9DNVZjhApzIqJ1AbE1hSjXkgJEr1_FkQqtlCCcKW7uIXIG_dUn8h1N_-pl9lRmlyRNT5OXw33auKhO49H2OKOyj5WWe5g-Imtazx9opH0Jp2Mc91ShdARSATm8efr1HmMbY_n6b2mW7p_4MAt82jFCMil7i1_R2CQHGfbABePIpvoSetX9Jl3Bj5WUMOdKV-ahvwNvdowo3CrgjKz7fmL1mEyth9pTKiDgOC-5M-lP_KKCqRd49d_SiJSifo-H5uz-0tlwqbQDp6MscLPjfOXLxxNTzYnCnUOiS2mRnl0CAgnsIjV1pEVxJGttSR_Om-EwLx6IicGvSlDPvot9o-S88bxMJ5j2eO52qzQg0cEt4vCJsuJn8w-Vp38-GpAfploC2QpBwpE0Vg06_8wJ_ENP3ZxBDiZJF3HUjDJBWDh6K08o2fh4PuDY4JL2E9NS08M8Tca54mCFPZ91V-liiLBalSaIFvia32ntcopuryZj_uWqyA-D0KB9afOMi3UTRvC4r0Y0MXceTlOa-D6DOAsFsIW7vfK8tOCwfn_zwFVq8E-_jzqomdtQhygG8J7Sy22nphgnhSwMeC_nr7guwuxEPp0zdjjrdU-dYeOrfwrAzRiwj4gn2FnsYbi3ItwuIO4grUiqAePydxNemRX3q--ggTb4QK_UEbdUP5_mtS5EntC6cddvvmAH-HAVB5yiFYISZSW4F_UFMvE7CLGpEfwrAiChHywdqfWyNshPkf8i05GqrvsdpZREiYp0FWF9O7GQyQDrTGP25JMykSq_Tux4KuJhNfUaOned10WPfuKauOMpGV5tRphrpJFA-s19l551ATmhMxEGF_9Z9Y7hQC4LNLqGcmNjSOwLN-l7pQk3U4if7tVkZGtDvb3QLPtxp5SqYu3gN3KegfhFE0-H9hdofnPe65pEFU34t7fLTlrxc5mNI4bNArty7vQafvQWB2IVbAglt6xschDVUT9pAnLfCZ96dL6L8YBuJ8V9FUeOVumBDzL8_Y4DF-gMCREKUMyH1jAYH23YvAdnwvbr2mCYz4O34f7PcUfV4SfecG1YYjwprAIG8&af=[APIFRAMEWORKS]&vv=[VASTVERSIONS]&mm=[MEDIAMIME]&pbm=[PLAYBACKMETHODS]|Referer=https%3A%2F%2Fwww.dailymotion.com%2Fplayer%2Fmetadata%2Fvideo%2Fx8nlwwo%3Fembedder%3Dhttps%253A%252F%252Fwww.telemetro.com%252Fendirecto
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=300b58dfdaf35e8537ce25c39e99aec7:6fc107a6f62f39da27b36ff079d7f937
+#EXTINF:-1 tvg-id="td-32" tvg-logo="https://playlatam.site/logos/canales/telemundo_deportes_color.png?v=26" tvg-chno="160" group-title="Deporte",Telemundo Deportes · USA
+https://square-feather-406d.kartinadaren.workers.dev/https://akam.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(telemundodeportes)/master.mpd
+#EXTINF:-1 tvg-id="tvbol-34572810" tvg-logo="https://playlatam.site/logos/canales/Telemundo_color.png?v=26" tvg-chno="161" group-title="Usa",Telemundo Puerto Rico
+https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
+#EXTINF:-1 tvg-id="tvbol-34572815" tvg-logo="https://playlatam.site/logos/canales/telemundo_punto_2_color.png?v=26" tvg-chno="162" group-title="Ee uu",Telemundo Punto 2 · Puerto Rico
+https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream2/master.m3u8
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=739cd40be1473c09ae918d89d2132200:16220f085ba18266a0db6542a9512c70
+#EXTINF:-1 tvg-id="deporagenda-telemundo" tvg-logo="https://playlatam.site/logos/canales/Telemundo_color.png?v=26" tvg-chno="163" group-title="Usa",Telemundo San Antonio · USA
+https://square-feather-406d.kartinadaren.workers.dev/https://akam.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(KVDA)/master.mpd|Referer=https%3A%2F%2Fnowtv.express.com.ar%2F
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a0954e4858cc2c0e7e4c85cc57ccb5d3:fef591636b2732d9624bdfd624dddcc5
+#EXTINF:-1 tvg-id="b931b50d7db2" tvg-logo="https://playlatam.site/logos/canales/Telemundo_color.png?v=26" tvg-chno="164" group-title="Usa",Telemundo · USA
+https://vi-cache02.atnicdn.com/live/edsche/viya_telemundo/dash/viya_telemundo.mpd|Referer=https%3A%2F%2Fwww.telemundo.com%2F
+#EXTINF:-1 tvg-id="fijo_telenord8_do" tvg-logo="https://playlatam.site/logos/canales/telenord_8_rd_color.png?v=26" tvg-chno="165" group-title="República Dominicana",Telenord 8 · República Dominicana
+https://fox.hostlagarto.com:8081/telenord8/playlist.m3u8|Referer=https%3A%2F%2Ffox.hostlagarto.com%3A8081%2Ftelenord8%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="fijo_telenord12_do" tvg-logo="https://playlatam.site/logos/canales/telenord_12_rd_color.png?v=26" tvg-chno="166" group-title="República Dominicana",Telenord 12 · República Dominicana
+https://fox.hostlagarto.com:8081/telenord12/playlist.m3u8|Referer=https%3A%2F%2Ffox.hostlagarto.com%3A8081%2Ftelenord12%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="fijo_teletica_cr" tvg-logo="https://playlatam.site/logos/canales/teletica_color.png?v=26" tvg-chno="167" group-title="Costa Rica",Teletica · Costa Rica
+http://138.59.177.78:9999/play/a09e/index.m3u8|Referer=http%3A%2F%2F138.59.177.78%3A9999%2Fplay%2Fa09e%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_teleuniverso_do_3" tvg-logo="https://playlatam.site/logos/canales/teleuniverso_rd_color.png?v=26" tvg-chno="168" group-title="República Dominicana",Teleuniverso · República Dominicana
+http://45.166.93.156:9999/play/a00m/index.m3u8|Referer=http%3A%2F%2F45.166.93.156%3A9999%2Fplay%2Fa00m%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_televen_ve" tvg-logo="https://playlatam.site/logos/canales/televen_venezuela_color.png?v=26" tvg-chno="169" group-title="Venezuela",Televen · Venezuela
+http://200.59.191.177:8000/play/a00k/index.m3u8|Referer=http%3A%2F%2F200.59.191.177%3A8000%2Fplay%2Fa00k%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_tn23_gt" tvg-logo="https://playlatam.site/logos/canales/tn23_guatemala_color.png?v=26" tvg-chno="170" group-title="Guatemala",TN23 · Guatemala
+http://181.119.177.253:8000/play/a09t/index.m3u8|Referer=http%3A%2F%2F181.119.177.253%3A8000%2Fplay%2Fa09t%2Findex.m3u8
+#EXTINF:-1 tvg-id="ins-F71" tvg-logo="https://playlatam.site/logos/canales/TNT_Sports_1_color.png?v=26" tvg-chno="171" group-title="Reino Unido",TNT Sports 1 · F71
+https://edge1.candyshop.st/live3/F71/index.m3u8?st=C0wxNPjZtuXloc_CtodN3w&e=1798275762
+#EXTINF:-1 tvg-id="ins-126" tvg-logo="https://playlatam.site/logos/canales/TNT_Sports_1_color.png?v=26" tvg-chno="172" group-title="Reino Unido",TNT Sports 1 · H126
+https://edge3.candyshop.st/live3/H126/index.m3u8?st=HDnM0NlVjwPufSkLfEF9WQ&e=1798275732
+#EXTINF:-1 tvg-id="0319b93f598e" tvg-logo="https://playlatam.site/logos/canales/TNT_Sports_Premium_color.png?v=26" tvg-chno="173" group-title="Argentina",TNT Sports Premium · Argentina
+https://edge1.candyshop.st/live3/E6/index.m3u8?st=O4h_RldQon4-1JV-fAt33Q&e=1798275289
+#EXTINF:-1 tvg-id="635491602e23" tvg-logo="https://playlatam.site/logos/canales/TNT_Sports_Premium_color.png?v=26" tvg-chno="174" group-title="Deporte",TNT Sports Premium · Chile
+https://khala.futvivosk.com/global/tntsportschile/index.m3u8?ip=65.21.29.102&token=cdf1ee89b3ecd485c2142c4235c9eb736acf246d-b3-1798309442-1798255442|Referer=https%3A%2F%2Fstreamxhd.com%2Flive1.php%3Fstream%3Dtntsportschile
+#EXTINF:-1 tvg-id="ins-E4" tvg-logo="https://playlatam.site/logos/canales/TNT_Sports_Premium_color.png?v=26" tvg-chno="175" group-title="Chile",TNT Sports Premium · E4
+https://edge1.candyshop.st/live3/E4/index.m3u8?st=z6yGfWzcSdJRW4nMDpIFSg&e=1798275730
+#EXTINF:-1 tvg-id="ins-83" tvg-logo="https://playlatam.site/logos/canales/TNT_Sports_Premium_color.png?v=26" tvg-chno="176" group-title="Chile",TNT Sports Premium · H83
+https://edge3.candyshop.st/live3/H83/index.m3u8?st=Dc3ggHTG0AbLzMNU47cSNg&e=1798275760
+#EXTINF:-1 tvg-id="fijo_trece_py" tvg-logo="https://playlatam.site/logos/canales/trece_paraguay_color.png?v=26" tvg-chno="177" group-title="Paraguay",Trece · Paraguay
+http://45.170.130.224:8000/play/a050/index.m3u8?hls|Referer=http%3A%2F%2F45.170.130.224%3A8000%2Fplay%2Fa050%2Findex.m3u8%3Fhls
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411
+#EXTINF:-1 tvg-id="geespy-canales-de-partidos-tudn-mexico-fhd-f26a655fb8" tvg-logo="https://playlatam.site/logos/canales/TUDN_color.png?v=26" tvg-chno="178" group-title="México",TUDN · México
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd
+#EXTINF:-1 tvg-id="76a53ba4a479" tvg-logo="https://playlatam.site/logos/canales/TUDN_color.png?v=26" tvg-chno="180" group-title="Usa",TUDN · USA
+https://edge2.candyshop.st/live3/F160/index.m3u8?st=XAbcJqMtLQu50VORvILV_Q&e=1798275712
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0da6e721f05342e8808f69f1a695d425:438dded7848deef8586360b1deaf0a77
+#EXTINF:-1 tvg-id="deporagenda-tv3" tvg-logo="https://playlatam.site/logos/canales/tv3_color.png?v=26" tvg-chno="181" group-title="España",TV3 · España
+https://cache2.zapitv.com/live/eds_c2/tv3_hd/dash_live_ez/tv3_hd.mpd|Referer=https%3A%2F%2Fwww.izzigo.tv%2F
+#EXTINF:-1 tvg-id="fijo_tvperu_megaandina" tvg-logo="https://playlatam.site/logos/canales/tv_peru_color.png?v=26" tvg-chno="182" group-title="Perú",TV Perú
+http://45.186.254.75:8000/play/a0c4/index.m3u8|Referer=http%3A%2F%2F45.186.254.75%3A8000%2Fplay%2Fa0c4%2Findex.m3u8
+#EXTINF:-1 tvg-id="panama-vivo-tvmax" tvg-logo="https://playlatam.site/logos/canales/tvmax_panama_color.png?v=26" tvg-chno="184" group-title="Panamá",TVMAX · Panamá
+https://playlatam.site/en-vivo/panama/tvmax.m3u8
+#EXTINF:-1 tvg-id="panama-vivo-tvn" tvg-logo="https://playlatam.site/logos/canales/tvn_panama_color.png?v=26" tvg-chno="185" group-title="Panamá",TVN · Panamá
+https://playlatam.site/en-vivo/panama/tvn.m3u8
+#EXTINF:-1 tvg-id="fijo_tyc_sports_abierto" tvg-logo="https://playlatam.site/logos/canales/TyC_Sports_color.png?v=26" tvg-chno="186" group-title="Argentina",TyC Sports · Argentina
+https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8|Referer=https%3A%2F%2Famg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv%2Fts-us-e2-n2%2Fplaylist%2Famg26268-sportsstudio-tycsports-freelivesportsemea%2Fplaylist.m3u8
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5d6c647cd1b56550bd34349b68ec8c82:09f952780ba5b30bc222439aaa3ac09b
+#EXTINF:-1 tvg-id="geespy-bein-sports-bein-sports-2952540d81" tvg-logo="https://playlatam.site/logos/canales/Unbeaten_color.png?v=26" tvg-chno="189" group-title="BeIN Sports",Unbeaten
+https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/igtio3ifkx/out/v1/3e305fd8d7eb4c489e80a71513206a7d/cenc.mpd
+#EXTINF:-1 tvg-id="fijo_unicanal_py" tvg-logo="https://playlatam.site/logos/canales/unicanal_paraguay_color.png?v=26" tvg-chno="190" group-title="Paraguay",Unicanal · Paraguay
+http://45.170.130.224:8000/play/a04y/index.m3u8?hls|Referer=http%3A%2F%2F45.170.130.224%3A8000%2Fplay%2Fa04y%2Findex.m3u8%3Fhls
+#EXTINF:-1 tvg-id="da722fc1ae7f" tvg-logo="https://playlatam.site/logos/canales/universo_color.png?v=26" tvg-chno="191" group-title="Deporte",Universo
+https://khala.futvivosk.com/global/universo/index.m3u8?ip=65.21.29.102&token=6cc99fd17fc99708917c579358a9be7bf11d674e-40-1798309442-1798255442|Referer=https%3A%2F%2Fstreamxhd1.com%2Flive1.php%3Fstream%3Duniverso
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=96b67fa09140329a89b7a1ead134eda3:c618d32c56cdc6cad8330eb98507ca3f
+#EXTINF:-1 tvg-id="deporagenda-universo" tvg-logo="https://playlatam.site/logos/canales/universo_color.png?v=26" tvg-chno="192" group-title="Usa",Universo · USA
+https://square-feather-406d.kartinadaren.workers.dev/https://akam.stream.peacocktv.com/Content/CMAF_OL2-CTR-4s-v2/Live/channel(universo-east)/master.mpd|Referer=https%3A%2F%2Fwww.nbc.com%2F
+#EXTINF:-1 tvg-id="ins-72" tvg-logo="https://playlatam.site/logos/canales/universo_color.png?v=26" tvg-chno="193" group-title="Usa",Universo · USA
+https://candyshop.st/live3/H72/index.m3u8?st=RlMfLvdZjLfKmjJXMkMycg&e=1798275727
+#EXTINF:-1 tvg-id="fijo_venevision_ve" tvg-logo="https://playlatam.site/logos/canales/venevision_venezuela_color.png?v=26" tvg-chno="195" group-title="Venezuela",Venevisión · Venezuela
+http://181.78.8.199:8000/play/a0if/index.m3u8|Referer=http%3A%2F%2F181.78.8.199%3A8000%2Fplay%2Fa0if%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_vtv_ve_2" tvg-logo="https://playlatam.site/logos/canales/vtv_venezuela_color.png?v=26" tvg-chno="196" group-title="Venezuela",VTV · Venezuela
+http://200.59.191.177:8000/play/a0l5/index.m3u8|Referer=http%3A%2F%2F200.59.191.177%3A8000%2Fplay%2Fa0l5%2Findex.m3u8
+#EXTINF:-1 tvg-id="fijo_willax_megaandina" tvg-logo="https://playlatam.site/logos/canales/willax_peru_color.png?v=26" tvg-chno="197" group-title="Perú",Willax · Perú
+http://181.224.255.210:8001/play/a0sp/index.m3u8|Referer=http%3A%2F%2F181.224.255.210%3A8001%2Fplay%2Fa0sp%2Findex.m3u8
+#EXTINF:-1 tvg-id="8bade6fa5f86" tvg-logo="https://playlatam.site/logos/canales/win_sports_plus_color.png?v=26" tvg-chno="198" group-title="Deporte",Win Sports Plus + · Colombia
+https://khala.futvivosk.com/global/winplus/index.m3u8?ip=65.21.29.102&token=03132edc226ea3e781cfacd8bc25a29d32db21e0-c7-1798309445-1798255445|Referer=https%3A%2F%2Fstreamxhd.com%2Flive1.php%3Fstream%3Dwinplus
+#EXTINF:-1 tvg-id="fijo_xtremochannel_do" tvg-logo="https://playlatam.site/logos/canales/xtremo_channel_rd_color.png?v=26" tvg-chno="199" group-title="República Dominicana",Xtremo Channel · República Dominicana
+https://ss2.tvrdomi.com:1936/xtremochannel/xtremochannel/playlist.m3u8|Referer=https%3A%2F%2Fss2.tvrdomi.com%3A1936%2Fxtremochannel%2Fxtremochannel%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="fijo_aguilatv_do" tvg-logo="https://playlatam.site/logos/canales/aguila_tv_rd_color.png?v=26" tvg-chno="200" group-title="República Dominicana",Águila TV · República Dominicana
+https://fox.hostlagarto.com:8081/aguilatv/playlist.m3u8|Referer=https%3A%2F%2Ffox.hostlagarto.com%3A8081%2Faguilatv%2Fplaylist.m3u8
+#EXTINF:-1 tvg-id="pere-antena3" tvg-logo="https://playlatam.site/logos/canales/antena_3_color.png?v=26" tvg-chno="" group-title="España",Antena 3 · España
+https://playlatam.site/perelman/antena3?|User-Agent=Dalvik%2F2.1.0%20(Linux%3B%20U%3B%20Android%2013%3B%20M2101K6G%20Build%2FTKQ1.221114.001)&X-Cred=54bd01cb.7c9a4e2b.1798263610.f787c4f5ab060a98cb1e415452a1804033cb10af9f65f0eaba2cc7c103f503b0&X-Aparato=7c9a4e2b&X-Pantalla=tele&X-App-Version=188
