@@ -2,127 +2,17 @@
 <html lang="es">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>EpicTV · catálogo y lista maestra</title>
+<title>SalsaTV</title>
 <style>
-  :root{color-scheme:dark}
-  *{box-sizing:border-box}
-  body{margin:0;font:15px/1.4 system-ui,Segoe UI,Roboto,sans-serif;background:#0e1015;color:#e9ecf1}
-  header{padding:18px 16px 10px;max-width:1100px;margin:auto}
-  h1{margin:0 0 4px;font-size:22px}
-  .sub{color:#9aa3b2;font-size:13px}
-  .links{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
-  .links a{background:#1b2130;color:#cfe0ff;text-decoration:none;padding:8px 12px;border-radius:8px;font-size:13px;border:1px solid #2b3448}
-  .links a:hover{background:#243049}
-  main{max-width:1100px;margin:auto;padding:0 16px 40px}
-  .barra{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:14px 0}
-  input[type=search]{flex:1;min-width:200px;padding:10px 12px;border-radius:8px;border:1px solid #2b3448;background:#141926;color:#e9ecf1;font-size:15px}
-  .tab{padding:8px 12px;border-radius:8px;border:1px solid #2b3448;background:#141926;color:#cfe0ff;cursor:pointer;font-size:13px}
-  .tab.on{background:#2b5cff;border-color:#2b5cff;color:#fff}
-  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:12px;margin-top:10px}
-  .card{background:#151a26;border-radius:10px;overflow:hidden;border:1px solid #222a3b}
-  .card img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;background:#1d2333}
-  .card .n{padding:7px 8px 2px;font-size:12.5px;font-weight:600;line-height:1.25;max-height:2.5em;overflow:hidden}
-  .card .a{padding:0 8px 8px;color:#8d97a8;font-size:11px}
-  .mas{display:block;margin:16px auto;padding:10px 18px;border-radius:8px;border:1px solid #2b3448;background:#1b2130;color:#cfe0ff;cursor:pointer}
-  .info{color:#8d97a8;font-size:12.5px;margin:6px 0 0}
-  .canales{columns:2 260px;font-size:13px;color:#c7cedb;margin-top:8px}
-  .canales div{break-inside:avoid;padding:2px 0}
-  footer{max-width:1100px;margin:auto;padding:0 16px 30px;color:#69738a;font-size:12px}
+  body{margin:0;font:16px/1.5 system-ui,Segoe UI,Roboto,sans-serif;background:#0e1015;color:#e9ecf1;display:grid;place-items:center;min-height:100vh}
+  main{max-width:560px;padding:28px;text-align:center}
+  h1{font-size:30px;margin:0 0 8px}
+  p{color:#9aa3b2;margin:6px 0}
+  code{background:#1b2130;padding:2px 6px;border-radius:5px;color:#cfe0ff}
 </style>
-<header>
-  <h1>EpicTV · catálogo y lista maestra</h1>
-  <div class="sub" id="sub">cargando…</div>
-  <div class="links">
-    <a href="EpicTV_canales_directo.m3u" download>⬇ M3U canales (directo)</a>
-    <a href="datos/canales.json" target="_blank">canales.json</a>
-    <a href="datos/catalogo_vod.json" target="_blank">catalogo_vod.json</a>
-    <a href="datos/credenciales.json" target="_blank">credenciales.json</a>
-    <a href="datos/categorias.json" target="_blank">categorias.json</a>
-  </div>
-</header>
 <main>
-  <div class="barra">
-    <input id="q" type="search" placeholder="Buscar película o serie…">
-    <button class="tab on" data-t="">Todo</button>
-    <button class="tab" data-t="pelicula">Películas</button>
-    <button class="tab" data-t="serie">Series</button>
-    <button class="tab" data-t="canal">Canales</button>
-  </div>
-  <div class="info" id="info"></div>
-  <div class="grid" id="grid"></div>
-  <button class="mas" id="mas" hidden>Ver más</button>
-  <div class="canales" id="canales"></div>
+  <h1>SalsaTV</h1>
+  <p>Repositorio público de la portada.</p>
+  <p>Los catálogos están guardados en privado (<code>salsatv-datos</code>).</p>
 </main>
-<footer>Datos extraídos de la API de EpicTV (playlatam.site). Los enlaces M3U de canales necesitan cabeceras (X-Cred) o el servidor/proxy local.</footer>
-<script>
-const $ = s => document.querySelector(s);
-let CAT = [], CAN = [], tipo = '', lista = [], mostrados = 0, PASO = 96;
-const norm = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-
-function pintar(reset) {
-  const g = $('#grid');
-  if (reset) { g.innerHTML = ''; mostrados = 0; }
-  const fin = Math.min(mostrados + PASO, lista.length);
-  for (let i = mostrados; i < fin; i++) lista[i](g);
-  mostrados = fin;
-  $('#mas').hidden = mostrados >= lista.length;
-  $('#info').textContent = lista.length + ' resultado(s)' + (mostrados < lista.length ? ' · mostrando ' + mostrados : '');
-}
-
-function filtrar() {
-  const q = norm($('#q').value.trim());
-  lista = [];
-  if (tipo !== 'canal') {
-    for (const it of CAT) {
-      if (tipo && it.tipo !== tipo) continue;
-      if (q && norm(it.nombre).indexOf(q) < 0) continue;
-      lista.push(g => {
-        const a = document.createElement('a');
-        a.className = 'card'; a.style.textDecoration = 'none'; a.style.color = 'inherit';
-        a.href = 'https://playlatam.site/vod/' + (it.tipo === 'serie' ? 'cartel' : 'cartel') + '/' + it.id + '.jpg';
-        a.target = '_blank'; a.rel = 'noopener';
-        a.innerHTML = '<img loading="lazy" src="https://playlatam.site/vod/cartel/' + it.id + '.jpg" alt="">' +
-          '<div class="n"></div><div class="a"></div>';
-        a.querySelector('.n').textContent = it.nombre;
-        a.querySelector('.a').textContent = (it.tipo === 'serie' ? 'Serie' : 'Película') + (it.anio ? ' · ' + it.anio : '');
-        g.appendChild(a);
-      });
-    }
-  }
-  if (!tipo || tipo === 'canal') {
-    for (const c of CAN) {
-      if (q && norm(c.nombre).indexOf(q) < 0) continue;
-      lista.push(g => {
-        const d = document.createElement('div');
-        d.className = 'card';
-        d.innerHTML = '<img loading="lazy" alt=""><div class="n"></div><div class="a"></div>';
-        const img = d.querySelector('img');
-        if (c.logo) img.src = c.logo; else img.remove();
-        d.querySelector('.n').textContent = c.nombre;
-        d.querySelector('.a').textContent = (c.tipo === 'perelman' ? 'Perelman' : c.tipo === 'resuelto' ? 'Listo (' + (c.stream && c.stream.via || '') + ')' : 'Sin resolver') + (c.grupo ? ' · ' + c.grupo : '');
-        g.appendChild(d);
-      });
-    }
-  }
-  pintar(true);
-}
-
-$('#q').addEventListener('input', () => { clearTimeout(window.__t); window.__t = setTimeout(filtrar, 180); });
-document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => {
-  document.querySelectorAll('.tab').forEach(x => x.classList.remove('on'));
-  b.classList.add('on'); tipo = b.dataset.t; filtrar();
-}));
-$('#mas').addEventListener('click', () => pintar(false));
-
-(async () => {
-  try {
-    const [c, k] = await Promise.all([fetch('datos/catalogo_vod.json').then(r => r.json()), fetch('datos/canales.json').then(r => r.json())]);
-    CAT = c.items || []; CAN = k.canales || [];
-    $('#sub').textContent = CAT.length.toLocaleString('es') + ' títulos (' + (c.byTipo && c.byTipo.pelicula || 0).toLocaleString('es') + ' películas, ' + (c.byTipo && c.byTipo.serie || 0).toLocaleString('es') + ' series) · ' + CAN.length + ' canales · actualizado ' + (c.generado || '').slice(0, 16).replace('T', ' ');
-    filtrar();
-  } catch (e) {
-    $('#sub').textContent = 'Error cargando los datos: ' + e.message;
-  }
-})();
-</script>
 </html>
